@@ -12,3 +12,8 @@ resources:
   - 30-frontend.yaml
   - 40-pdb.yaml
   - 50-ingress.yaml
+images:
+  - name: medmehdiboukallouch/travelo-backend
+    newTag: "786a12c6"
+  - name: medmehdiboukallouch/travelo-frontend
+    newTag: "874d1f1a"
