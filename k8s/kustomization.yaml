@@ -13,8 +13,8 @@ resources:
   - 40-pdb.yaml
   - 50-ingress.yaml
 images:
-  - name: mehdiboukallouch/travelo-backend       # nom écrit dans 20-backend.yaml
-    newName: medmehdiboukallouch/travelo-backend # compte des pipelines du Devoir 1
+  - name: mehdiboukallouch/travelo-backend
+    newName: medmehdiboukallouch/travelo-backend
     newTag: "786a12c6"
   - name: mehdiboukallouch/travelo-frontend
     newName: medmehdiboukallouch/travelo-frontend
