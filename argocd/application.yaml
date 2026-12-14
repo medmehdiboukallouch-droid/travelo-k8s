@@ -1,0 +1,10 @@
+  source:
+    repoURL: https://gitlab.com/travelo-app1/travelo-k8s.git
+    targetRevision: main
+    path: <dossier-du-chart>        # ex. charts/travelo
+    helm:
+      valueFiles:
+        - values.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: travelo
